@@ -4,6 +4,7 @@
 
 🔗 https://public.tableau.com:9443/views/AFCSInventoryAnalysis/AFCSSparePartsReadiness?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
+<img width="1369" height="772" alt="Screenshot 2026-12-08 at 9 05 41 PM" src="https://github.com/user-attachments/assets/890b21b2-bfd7-47ca-8369-ed467b750aba" />
 
 
 ---
